@@ -28,3 +28,5 @@ the five folds (SD **0.0013**).
 | User-based KNN | k=30, MSD similarity, shrinkage=2 |
 | Item-based KNN | k=40, cosine similarity, shrinkage=0 |
 | Matrix factorization | |
+
+## Final Model
