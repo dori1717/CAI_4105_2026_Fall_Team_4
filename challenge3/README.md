@@ -1,5 +1,12 @@
 # Challenge 3 — Rating Prediction
-## Data Preparation and Validation
+
+## Approach
+1. Prepare the data and establish validation strategy
+2. Develop mean-based baseline for comparison
+3. Develop the rest of the required models, improve them through tuning, and evaluate their performance using RMSE as the primary metric
+4. Compile results, select and train the final model for predictions
+
+## Data Preparation and Validation Strategy
 
 We checked the 7,500 training ratings for missing values, duplicate IDs,
 repeated user–item pairs, and ratings outside the 1–5 scale. The training
@@ -12,3 +19,12 @@ cross-validation.
 
 The global-mean baseline achieved a mean CV RMSE of **0.9988** across
 the five folds (SD **0.0013**).
+
+## Models Evaluated
+
+| Model | Best Settings |
+|---|---|
+| Mean-based baseline | Global training mean |
+| User-based KNN | k=30, MSD similarity, shrinkage=2 |
+| Item-based KNN | k=40, cosine similarity, shrinkage=0 |
+| Matrix factorization | |
