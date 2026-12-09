@@ -27,6 +27,6 @@ the five folds (SD **0.0013**).
 | Mean-based baseline | Global training mean |
 | User-based KNN | k=30, MSD similarity, shrinkage=2 |
 | Item-based KNN | k=40, cosine similarity, shrinkage=0 |
-| Matrix factorization | |
+| Matrix factorization | 100 latent factors, reg=0.2, 150 epochs (lr=0.005) |
 
 ## Final Model
