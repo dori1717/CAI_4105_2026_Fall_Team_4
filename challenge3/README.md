@@ -15,7 +15,9 @@ data cover 200 users and 200 items, with 81.25% of possible pairs unobserved.
 We reserved 1,500 ratings for final holdout evaluation and used stratified
 5-fold cross-validation on the remaining 6,000 ratings. The shared splits
 are in `validation_folds.csv`. Fold 0 is the holdout, and folds 1–5 are for
-cross-validation.
+cross-validation. Fold 0 is never used during development for fitting or 
+tuning; it is reserved for a final check of the models' performance on unseen 
+ratings.
 
 The global-mean baseline achieved a mean CV RMSE of **0.9988** across
 the five folds (SD **0.0013**).
