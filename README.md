@@ -1,17 +1,23 @@
 # CAI 4105 - Fall 2026 - Team 4
 
-This repository contains our team's work for both course challenges.
+This repository contains our team's work for the three course challenges.
 
 | Challenge | Task | Final notebook | Predictions | Details |
 |---|---|---|---|---|
 | Challenge 1 | Apartment rent prediction (regression, RMSE) | [notebooks/06_final_model.ipynb](notebooks/06_final_model.ipynb) | [predictions.csv](predictions.csv) | this README, below |
 | Challenge 2 | Online purchase prediction (classification, F1 for `Revenue=True`) | [challenge2/04_final_model.ipynb](challenge2/04_final_model.ipynb) | [challenge2/predictions.csv](challenge2/predictions.csv) | [challenge2/README.md](challenge2/README.md) |
+| Challenge 3 | Rating prediction (recommender systems, RMSE) | [challenge3/04_final_model.ipynb](challenge3/04_final_model.ipynb) | [challenge3/predictions.csv](challenge3/predictions.csv) | [challenge3/README.md](challenge3/README.md) |
 
 ## Team Members
 - Dariya
 - Bakai
 - Rimma
 - Niyaz
+
+## Challenge 3: Rating Prediction
+All Challenge 3 files are in the [challenge3/](challenge3/) folder: the notebooks, the data, the shared validation folds, `predictions.csv`, `requirements.txt`, and a separate [README](challenge3/README.md) with the approach, validation strategy, model comparison, final model, and instructions to reproduce the results.
+
+We predict the rating (1 to 5) that a user would give to an item. A mean-based baseline, user-based KNN, item-based KNN, and matrix factorization are compared on the same five cross-validation folds and checked on a holdout. The final model is a tuned matrix factorization averaged over 10 random seeds, with a CV RMSE of 0.9031 and a holdout RMSE of 0.8961 (global-mean baseline: 0.9988).
 
 ## Challenge 2: Online Purchase Prediction
 All Challenge 2 files are in the [challenge2/](challenge2/) folder: the notebooks, the data, `predictions.csv`, `requirements.txt`, and a separate [README](challenge2/README.md) with the approach, validation strategy, model comparison, final model, and instructions to reproduce the results.
